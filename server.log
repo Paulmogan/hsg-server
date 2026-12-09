@@ -1,0 +1,39 @@
+◇ injected env (10) from .env
+◇ injected env (0) from .env
+HSG API running on port 4000
+Error: Name, email and message are required
+    at C:\HAMZA\server\index.js:449:48
+    at C:\HAMZA\server\index.js:32:34
+    at Layer.handleRequest (C:\HAMZA\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\HAMZA\server\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\HAMZA\server\node_modules\router\lib\route.js:117:3)
+    at handle (C:\HAMZA\server\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\HAMZA\server\node_modules\router\lib\layer.js:152:17)
+    at C:\HAMZA\server\node_modules\router\index.js:295:15
+    at processParams (C:\HAMZA\server\node_modules\router\index.js:582:12)
+    at next (C:\HAMZA\server\node_modules\router\index.js:291:5) {
+  status: 400
+}
+Error: Name, email and message are required
+    at C:\HAMZA\server\index.js:449:48
+    at C:\HAMZA\server\index.js:32:34
+    at Layer.handleRequest (C:\HAMZA\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\HAMZA\server\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\HAMZA\server\node_modules\router\lib\route.js:117:3)
+    at handle (C:\HAMZA\server\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\HAMZA\server\node_modules\router\lib\layer.js:152:17)
+    at C:\HAMZA\server\node_modules\router\index.js:295:15
+    at processParams (C:\HAMZA\server\node_modules\router\index.js:582:12)
+    at next (C:\HAMZA\server\node_modules\router\index.js:291:5) {
+  status: 400
+}
+Error: Incorrect email or password
+    at C:\HAMZA\server\index.js:103:15
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  status: 400
+}
+Error: An account with that email already exists
+    at C:\HAMZA\server\index.js:93:43
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  status: 400
+}
